@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Aditya2saxena/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Aditya2saxena/Leetcode/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/Aditya2saxena/Leetcode/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/Aditya2saxena/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Aditya2saxena/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Aditya2saxena/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/Aditya2saxena/Leetcode/tree/master/0090-subsets-ii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Aditya2saxena/Leetcode/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aditya2saxena/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/Aditya2saxena/Leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Aditya2saxena/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aditya2saxena/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Aditya2saxena/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Aditya2saxena/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Aditya2saxena/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Aditya2saxena/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Aditya2saxena/Leetcode/tree/master/0217-contains-duplicate) |
@@ -341,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0176-second-highest-salary](https://github.com/Aditya2saxena/Leetcode/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/Aditya2saxena/Leetcode/tree/master/0177-nth-highest-salary) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aditya2saxena/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aditya2saxena/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
